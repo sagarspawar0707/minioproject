@@ -1,0 +1,16 @@
+# Ignore environment file
+.env
+.env.*
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+
+ragenv/
+venv/
+.venv/
+
+# Ignore logs
+*.log
+chroma_db
